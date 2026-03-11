@@ -1,62 +1,58 @@
-# 📚 Literalura — Catálogo de Livros com Spring Boot e PostgreSQL
+# 📚 LiterAlura
 
-Projeto desenvolvido em **Java com Spring Boot**, utilizando **Spring Data JPA**, **PostgreSQL** e integração com a **API Gutendex** (catálogo do Project Gutenberg).
+Projeto desenvolvido como parte do challenge da trilha **Java Back-End** do programa **Oracle Next Education (ONE)** em parceria com a **Alura**.
 
-O sistema permite buscar livros por título, armazenar os dados em banco de dados e realizar consultas locais por idioma e listagem geral, por meio de um **menu interativo no console**.
-
----
-
-## 🚀 Funcionalidades
-
-- 🔍 Buscar livros por título via API Gutendex
-- 💾 Salvar livros automaticamente no banco de dados PostgreSQL
-- 📚 Listar livros salvos localmente
-- 🌍 Listar livros por idioma
-- 🚫 Evita salvar livros duplicados
-- 📈 Exibe quantidade de downloads
+A aplicação permite buscar livros através de uma API pública, armazenar as informações em um banco de dados e realizar consultas sobre livros e autores registrados.
 
 ---
 
-## 🧱 Arquitetura do Projeto
+## 🚀 Tecnologias utilizadas
 
-O projeto segue boas práticas de **arquitetura em camadas**, com separação clara de responsabilidades:
-
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- **Java 17**
-- **Spring Boot 3**
-- **Spring Data JPA**
-- **Hibernate**
-- **PostgreSQL 18**
-- **Maven**
-- **API Gutendex**
-- **IntelliJ IDEA**
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- PostgreSQL
+- API HTTP (Gutendex API)
+- Jackson / Gson
+- IntelliJ IDEA
+- Git e GitHub
 
 ---
 
-## 🗄️ Banco de Dados
+## 📌 Funcionalidades
 
-O projeto utiliza **PostgreSQL** para persistência dos dados.
+A aplicação funciona através de um menu interativo no terminal que permite:
 
-### Exemplo de configuração (`application.properties`)
+- Buscar livros pelo título
+- Registrar livros no banco de dados
+- Listar livros registrados
+- Listar autores registrados
+- Listar autores vivos em determinado ano
+- Listar livros por idioma
 
-```properties
-spring.datasource.url=jdbc:postgresql://localhost:5433/literalura
-spring.datasource.username=postgres
-spring.datasource.password=SUA_SENHA_AQUI
+---
 
-spring.jpa.hibernate.ddl-auto=update
-spring.jpa.show-sql=true
+## 🌐 API utilizada
 
-mvn spring-boot:run
+Os dados dos livros são obtidos através da API:
 
-===== MENU LITERALURA =====
-1 - Buscar livro por título (API)
-2 - Listar livros salvos
-3 - Listar livros por idioma
-0 - Sair
-===========================
+https://gutendex.com/
 
+Essa API fornece informações sobre livros do **Projeto Gutenberg**, incluindo autores, idiomas e downloads.
+
+---
+
+## 👨‍💻 Autor
+
+Projeto desenvolvido por:
+
+**Pedro Henrique**
+
+Durante o programa **Oracle Next Education (ONE)**.
+
+---
+
+## 📜 Licença
+
+Este projeto foi desenvolvido para fins educacionais.
